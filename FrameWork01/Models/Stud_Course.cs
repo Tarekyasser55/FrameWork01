@@ -11,5 +11,7 @@ namespace FrameWork01.Models
         public int stud_ID { set; get; }
         public int Course_ID { set; get; }
         public int Grade { set; get; }
+        public Student student { set; get; }
+        public Course course { set; get }
     }
 }

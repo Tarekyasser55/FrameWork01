@@ -18,7 +18,7 @@ namespace FrameWork01.Models
         public string Name { set; get; } = null!;
         public int Ins_ID { set; get; }
         public DateTime HiringDate { set; get; }
-
+public ICollection<Instructor> instructors { set; get; }
 
     }
 }

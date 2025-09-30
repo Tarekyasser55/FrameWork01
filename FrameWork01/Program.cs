@@ -13,9 +13,9 @@ internal class Program
             Id = 1,
             FName = "tarek",
             LName = "yasser",
-            Address ="Giza",
-            Age =21,
-            D_id=2,
+            Address = "Giza",
+            Age = 21,
+            
 
         };
         context.students.Add(student);

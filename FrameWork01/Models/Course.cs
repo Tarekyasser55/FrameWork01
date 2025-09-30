@@ -16,6 +16,8 @@ namespace FrameWork01.Models
  public DateTime Duration { get; set; }
         public string Name { set; get; } = null!;
   public string Description { set; get; }
-   public int Top_ID { set; get; }
+   public Topic Top_ID { set; get; }
+        public ICollection<Stud_Course> Stud_Course { set; get; }
+        public ICollection<Course_Inst> course_Insts { set; get; }
     }
 }

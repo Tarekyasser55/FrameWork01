@@ -18,7 +18,7 @@ namespace FrameWork01.Models
         public string Address { set; get; }
         [NotMapped]
         public int Age { set; get; }
-        public int D_id { set; get; }
-
+        public Department D_id { set; get; }
+        public ICollection< Stud_Course> Stud_Course { set; get; }
     }
 }

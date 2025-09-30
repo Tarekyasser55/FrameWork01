@@ -16,5 +16,6 @@ namespace FrameWork01.Models
         public string? Adress { set; get; }
         public DateTime HourRate { set; get; } 
         public int Dept_ID { set; get; }
+        public ICollection<Course_Inst> course_Insts { set; get; }
     }
 }
